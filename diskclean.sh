@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -uo pipefail
 
-# diskclean — AI-assisted disk space scanner and cleaner
+# diskclean - AI-assisted disk space scanner and cleaner
 DATA_DIR="${HOME}/.openclaw/diskclean"
 SCAN_DIR="${DATA_DIR}/scans"
 LOG_FILE="${DATA_DIR}/deletion-log.jsonl"
@@ -467,7 +467,7 @@ case "${1:-help}" in
   history) cmd_history ;;
   help|*)
     cat >&2 <<'USAGE'
-diskclean — AI-assisted disk space scanner and cleaner
+diskclean - AI-assisted disk space scanner and cleaner
 
 Usage:
   diskclean scan              Full scan, outputs JSON report

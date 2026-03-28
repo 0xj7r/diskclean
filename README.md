@@ -2,7 +2,7 @@
 
 AI-assisted disk space scanner and cleaner. Like DaisyDisk, but open-source and AI-powered.
 
-Scans your home directory for reclaimable space — `node_modules`, build caches, package manager caches, old downloads, Docker, Xcode DerivedData, Python venvs, and more — then intelligently suggests or auto-cleans safe items with strict guardrails.
+Scans your home directory for reclaimable space: `node_modules`, build caches, package manager caches, old downloads, Docker, Xcode DerivedData, Python venvs, and more. Intelligently suggests or auto-cleans safe items with strict guardrails.
 
 ## Install
 
@@ -42,7 +42,7 @@ chmod +x diskclean.sh
 
 ### Two-Tier Safety Model
 
-**Safe tier** — Items on a strict whitelist that are older than an age gate. These are regenerable artifacts that can be auto-deleted:
+**Safe tier**: Items on a strict whitelist that are older than an age gate. These are regenerable artifacts that can be auto-deleted:
 
 | Category | Age Gate | Example |
 |----------|----------|---------|
@@ -56,7 +56,7 @@ chmod +x diskclean.sh
 | Xcode DerivedData | 7 days | `~/Library/Developer/Xcode/DerivedData` |
 | macOS logs (>50MB) | 30 days | `~/Library/Logs` |
 
-**Suggest tier** — Everything else. Shown in the report but never auto-deleted:
+**Suggest tier**: Everything else. Shown in the report but never auto-deleted:
 - Python virtual environments
 - Docker images/volumes
 - Large downloads (>100MB)
@@ -68,7 +68,7 @@ chmod +x diskclean.sh
 - Only operates under `$HOME`
 - Never touches `.git` directories, source code, documents, or photos
 - `node_modules` only deleted if `package.json` exists alongside
-- Dry-run is the default — `--confirm` required to delete
+- Dry-run is the default; `--confirm` required to delete
 - All deletions logged to `~/.openclaw/diskclean/deletion-log.jsonl`
 
 ## Output Format
